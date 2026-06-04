@@ -1,0 +1,53 @@
+.container {
+  display: flex;
+  max-width: 1000px;
+  margin: 0 auto;
+  margin-top: 40px;
+}
+.topBtn {
+  display: flex;
+  gap: 32px;
+}
+.contact_form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.contact_form form {
+  display: flex;
+  gap: 20px;
+  padding-bottom: 20px;
+  flex-direction: column;
+}
+.formControl {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  position: relative;
+}
+.formControl input {
+  padding: 0 8px;
+  height: 40px;
+}
+.formControl label {
+  position: absolute;
+  top: -12px;
+  left: 10px;
+  background-color: white;
+  padding: 0 10px;
+}
+.contactImage img {
+  height: 500px;
+  width: fit-content;
+}
+textarea {
+  min-width: 464px;
+  padding: 8px;
+}
+.outputSection{
+  background: gray;
+  width: 470px;
+  height: auto;
+  
+  border: 1px solid black;
+}
